@@ -1,0 +1,38 @@
+Each coin's own v1 + v4, fitted on data BEFORE Wed Nov 25 2026 only, then bet the bot's way from Nov 25 00:00 ET to the end of the data
+$100 fresh per coin; hybrid = average of v1 and v4; 50/50 with Kalshi's mid; Kelly switch; losing brake OFF; Kalshi 1-minute prices
+
+coin            to  bets  won  win% avg px  hybrid $ 1-contract  c/bet v1 alone $ v4 alone $   log loss: hybrid / Kalshi / blend
+--------------------------------------------------------------------------------------------------------------------------------
+ETH   Dec 08 17:45    52    8   15%    21c     -5.04      -3.68  -7.1c      +3.41      -4.38      0.5307 / 0.5265 / 0.5278
+SOL   Dec 08 18:00    34    5   15%    18c    -12.70      -1.72  -5.1c     -11.28     -19.97      0.5458 / 0.5447 / 0.5445
+XRP   Dec 08 18:00    46    8   17%    21c    -23.84      -2.37  -5.1c     -17.20     -18.84      0.5443 / 0.5423 / 0.5425
+DOGE  Dec 08 18:00    56   22   39%    31c    +25.80      +3.90  +7.0c     +40.16     -14.93      0.5548 / 0.5542 / 0.5534
+HYPE  Dec 08 18:00    51    8   16%    19c    -22.31      -2.42  -4.7c     -23.00     -12.03      0.5380 / 0.5372 / 0.5368
+      all coins together (each with its own $100): -38.09
+
+Training windows used (all before the simulated period):
+  ETH   v1 2026-10-14 09:00 -> 2026-11-24 23:45 (4,000)   v4 2025-12-09 19:15 -> 2026-10-14 08:45 (29,619)
+  SOL   v1 2026-10-14 09:00 -> 2026-11-24 23:45 (4,000)   v4 2026-01-07 19:15 -> 2026-10-14 08:45 (26,835)
+  XRP   v1 2026-10-14 09:00 -> 2026-11-24 23:45 (4,000)   v4 2026-02-10 19:15 -> 2026-10-14 08:45 (23,571)
+  DOGE  v1 2026-10-14 09:00 -> 2026-11-24 23:45 (4,000)   v4 2026-03-17 20:15 -> 2026-10-14 08:45 (20,211)
+  HYPE  v1 2026-10-14 09:00 -> 2026-11-24 23:45 (4,000)   v4 2026-04-01 00:00 -> 2026-10-14 08:45 (18,816)
+
+Day by day, hybrid ($):
+day             ETH      SOL      XRP     DOGE     HYPE
+Wed Nov 25    +1.25    +0.00    -2.27    -1.76    -1.22
+Thu Nov 26    -3.68    -1.58    -5.39    +0.59    -1.01
+Fri Nov 27    -1.49    +3.80    -0.21    -2.36    -1.04
+Sat Nov 28    -5.76   -11.13    +7.88   +23.93    -4.25
+Sun Nov 29    +6.38    -0.54    -3.78    -0.17    -3.23
+Mon Nov 30    +2.32    +5.02    -3.20    +3.84    +1.16
+Tue Dec 01    -2.89    -2.25    -2.21    -5.25    -1.26
+Wed Dec 02    +0.00    -1.67    +1.00    +0.07    +1.79
+Thu Dec 03    -0.39    -2.01    -1.18    -3.79    -5.23
+Fri Dec 04    -6.78    -2.93    -5.53    +1.16    -7.90
+Sat Dec 05    +7.72    +2.03    -8.30   +13.79    +8.23
+Sun Dec 06    -1.72    +0.00    -1.40    -3.89    -5.14
+Mon Dec 07    +0.00    -0.65    +0.00    -1.58    -1.02
+Tue Dec 08    +0.00    -0.79    +0.75    +1.22    -2.19
+
+log loss on the 1:00 / 5:00 / 10:00 checks with a two-sided quote: the blend (what the bot bets on)
+beating Kalshi's own number is the sign of an edge. Two weeks is a small sample - treat $ as noisy.

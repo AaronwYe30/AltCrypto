@@ -1,0 +1,64 @@
+v4 + Kelly switch on every Kalshi 15-min crypto series - exploratory, 2026-12-09 10:44 ET
+Bot rules (r32), $100 fresh each month; alts rescaled to BTC size month by month; Kalshi 1-minute prices.
+BTC from the local dataset (Dec 10 2025 -> Dec 04 2026); alts from each series' first market -> now.
+
+Coverage
+coin  first market months  windows  v4 ok priced rule ok
+--------------------------------------------------------
+BTC     2025-12-10     13   33,494   100%   100%     n/a
+ETH     2025-12-10     13   33,972   100%   100%   99.9%
+SOL     2026-01-09     12   31,609   100%   100%  100.0%
+XRP     2026-02-11     11   28,390   100%   100%   99.1%
+DOGE    2026-03-18     10   25,006   100%   100%  100.0%
+HYPE    2026-03-18     10   25,006    88%    88%   99.5%
+v4 ok = windows with the index data v4 needs; priced = also a two-sided Kalshi quote at 5:00;
+rule ok = index-rebuilt result matches Kalshi's official result (checks the index id/data).
+
+walk-forward: THE HONEST NUMBER - no model saw the month it scores
+coin    bets  win% 1-contract  c/bet     $ P&L  +months  worst mo   best mo  compounded  odd  no-odd $
+------------------------------------------------------------------------------------------------------
+BTC    2,357   52%     +73.93  +3.1c  +1268.51  10/13      -33.04   +453.10   79,921.25    4   +901.03
+ETH    1,619   39%     +23.48  +1.5c   +463.99   8/13      -25.11   +208.53    1,960.51    5   +134.79
+SOL    1,792   28%     +26.74  +1.5c   +199.93   7/12      -63.44    +79.17      173.39    5    +93.38
+XRP    1,889   68%     +79.05  +4.2c  +1215.81   9/11      -15.07   +420.51   68,672.53   11   +723.46
+DOGE   1,373   39%     +55.45  +4.0c   +636.69   8/10      -22.43   +236.33    4,918.95    1   +595.27
+HYPE   3,804   71%     -11.23  -0.3c   +192.19   7/9       -71.77   +120.69      128.99    8    +94.52
+
+v4 file: the file the bot runs; trained on BTC Nov 2025 - Oct 2026 (in-sample for BTC)
+coin    bets  win% 1-contract  c/bet     $ P&L  +months  worst mo   best mo  compounded  odd  no-odd $
+------------------------------------------------------------------------------------------------------
+BTC    1,878   57%     +69.60  +3.7c   +838.25  10/13      -28.13   +240.57   26,286.22    4   +687.70
+ETH    1,347   39%     +17.11  +1.3c   +713.65   9/13      -21.67   +385.14    3,293.48    5   +139.90
+SOL    1,538   26%     +20.07  +1.3c   +183.42   8/12      -59.16    +89.82      232.77    5    +86.94
+XRP    1,547   70%     +66.02  +4.3c  +1004.99   9/11      -14.72   +374.91   30,153.35   10   +557.77
+DOGE   1,165   37%     +41.67  +3.6c   +460.90   8/10      -20.66   +212.06    2,061.92    1   +424.14
+HYPE   3,380   73%      +2.08  +0.1c   +414.53   7/9       -70.31   +256.18      536.14    6   +342.69
+
+1-contract = P&L if every bet were 1 contract (size-free; compare coins on this and c/bet).
+$ P&L = sum of monthly P&L with $100 fresh each month.  compounded = $100 at the start, never reset
+(ignores how many contracts Kalshi could actually fill - unrealistic once bets reach thousands of $).
+odd = bets where Kalshi's mid was >40 points from v4 (the bot takes them); no-odd $ = $ P&L skipping them.
+
+Monthly $ P&L, walk-forward ($100 fresh each month; blank = no data):
+month         BTC      ETH      SOL      XRP     DOGE     HYPE
+2025-12    +57.95   +21.28                                    
+2026-01   +220.66  +208.53   +78.52                           
+2026-02   +155.14   +71.22   +79.17  +420.51                  
+2026-03   +212.79   +14.43   +56.50   +90.14  +236.33         
+2026-04   +453.10  +132.29   +63.01  +269.28   -22.43  +101.01
+2026-05    +17.49   +56.46   -43.46   +70.63   +69.72  +120.69
+2026-06    +86.59   +15.24   +10.49   +23.52   +57.95    +8.15
+2026-07    -10.78   -25.11   -13.50   +29.44   +11.07   +25.85
+2026-08    +73.72   -19.71   -63.44   +55.05  +222.99   -71.77
+2026-09    +34.89   +14.60   +68.82  +253.71   +22.70   +19.13
+2026-10    -33.04    -5.54    -3.94    -4.52   +33.91   -31.21
+2026-11     -1.93    -8.38   -34.54   +23.12   +21.56   +13.78
+2026-12     +1.93   -11.32    +2.30   -15.07   -17.11    +6.56
+
+By check, walk-forward, all alts together (1-contract P&L):
+  0:05      15 bets  win  40%      +0.91  (+6.1c/bet)
+  1:00   2,051 bets  win  59%     +57.38  (+2.8c/bet)
+  5:00   4,406 bets  win  54%     +67.39  (+1.5c/bet)
+  10:00   4,005 bets  win  52%     +47.81  (+1.2c/bet)
+
+Paste this whole report back to Claude.

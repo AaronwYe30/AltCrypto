@@ -1,0 +1,18 @@
+Per-coin v1 + v4 (KalshiBot's retrain recipe) - 2026-12-10 19:22 ET
+
+CHECK: refitted without the last 7 days, scored on them (log loss, lower = better; same windows in every column: checks with a two-sided Kalshi quote, spread <= 5c)
+coin  checks      v1      v4  hybrid  Kalshi bot blend  blend vs Kalshi
+-----------------------------------------------------------------------
+ETH    1,992  0.5264  0.5270  0.5260  0.5215    0.5230  +0.0016 (worse)
+SOL    1,992  0.5566  0.5597  0.5575  0.5573    0.5567  -0.0006 (better)
+XRP    1,992  0.5613  0.5676  0.5634  0.5640    0.5629  -0.0011 (better)
+DOGE   1,991  0.5556  0.5575  0.5555  0.5542    0.5539  -0.0003 (better)
+HYPE   1,991  0.5482  0.5478  0.5474  0.5480    0.5468  -0.0013 (better)
+bot blend = 50/50 Kalshi's mid + the coin's hybrid (what a bet would be based on).
+
+Final models -> models/<COIN>/direction_model_v1|v4_2026-12-10.json
+  ETH   v1 2026-10-30 04:00 -> 2026-12-10 18:45 ET (4,000 windows)   v4 2025-12-09 19:15 -> 2026-10-30 03:45 ET (31,135 windows)
+  SOL   v1 2026-10-30 04:00 -> 2026-12-10 18:45 ET (4,000 windows)   v4 2026-01-07 19:15 -> 2026-10-30 03:45 ET (28,351 windows)
+  XRP   v1 2026-10-30 04:00 -> 2026-12-10 18:45 ET (4,000 windows)   v4 2026-02-10 19:15 -> 2026-10-30 03:45 ET (25,087 windows)
+  DOGE  v1 2026-10-30 04:00 -> 2026-12-10 18:45 ET (4,000 windows)   v4 2026-03-17 20:15 -> 2026-10-30 03:45 ET (21,727 windows)
+  HYPE  v1 2026-10-30 04:00 -> 2026-12-10 18:45 ET (4,000 windows)   v4 2026-04-01 00:00 -> 2026-10-30 03:45 ET (20,332 windows)

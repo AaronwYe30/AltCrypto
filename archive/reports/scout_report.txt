@@ -1,0 +1,13 @@
+Kalshi 15-min crypto scout — 2026-12-08 05:58 local · prod key: loaded
+
+series      index        shard settled 2d med vol/mkt  spread typ 15m move        history
+-----------------------------------------------------------------------------------------
+KXBTC15M    BRTI             2        192  $5,182,033      0¢       0.259%  BRTI: 3600s/h
+KXETH15M    ETHUSDRTI        2        192    $310,183      0¢       0.225% ETHUSD_RTI: 3600s/h
+KXSOL15M    SOLUSDRTI        2        192    $157,819      0¢       0.254% SOLUSD_RTI: 3600s/h
+KXXRP15M    XRPUSDRTI        2        192    $167,125      0¢       0.274% XRPUSD_RTI: 3600s/h
+KXDOGE15M   DOGEUSDRTI       2        192     $89,537      0¢       0.285% DOGEUSD_RTI: 3600s/h
+KXHYPE15M   HYPEUSDRTI       2        192     $44,667      0¢       0.362% HYPEUSD_RTI: 3600s/h
+
+typ 15m move = median |settle - target| / target over the last 2 days (higher = more volatile).
+history = 1-second index values Kalshi returned for one recent hour (3,600 = complete).
